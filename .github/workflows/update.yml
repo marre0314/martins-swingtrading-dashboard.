@@ -17,6 +17,8 @@ jobs:
       - run: pip install -r requirements.txt
       - run: python fetch_prices.py
       - run: python backtest.py
+      - name: Testa marknadsfilter
+        run: python market_filter.py
       - name: Spara uppdatering
         run: |
           git config user.name 'github-actions[bot]'
