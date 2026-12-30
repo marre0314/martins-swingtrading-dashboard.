@@ -20,11 +20,12 @@ jobs:
       - name: Testa marknadsfilter
         run: python market_filter.py
       - run: python validate_filters.py
+      - run: python market_status.py
       - name: Spara uppdatering
         run: |
           git config user.name 'github-actions[bot]'
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
-          git add data.json backtest.json market_filter.json filter_validation.json
+          git add data.json backtest.json market_filter.json filter_validation.json market_status.json
           if ! git diff --cached --quiet; then
             git commit -m 'Uppdatera kurser och backtest'
             git push
