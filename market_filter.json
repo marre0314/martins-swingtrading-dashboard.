@@ -1,0 +1,63 @@
+{
+  "indices": {
+    "SE": "^OMX",
+    "US": "^GSPC"
+  },
+  "notes": "Exploratory in-sample test. Fixed USD/SEK 10, no daily MTM, index close on signal date; missing EMA history excludes signals. No live signal changes.",
+  "results": {
+    "none": {
+      "A": {
+        "end_sek": 21759.54,
+        "return_pct": 8.8,
+        "trades": 237,
+        "wins": 113,
+        "filtered_signals": 0,
+        "other_skipped": 1021
+      },
+      "B": {
+        "end_sek": 20817.52,
+        "return_pct": 4.09,
+        "trades": 168,
+        "wins": 83,
+        "filtered_signals": 0,
+        "other_skipped": 491
+      }
+    },
+    "ema200": {
+      "A": {
+        "end_sek": 23363.05,
+        "return_pct": 16.82,
+        "trades": 225,
+        "wins": 112,
+        "filtered_signals": 81,
+        "other_skipped": 952
+      },
+      "B": {
+        "end_sek": 23011.87,
+        "return_pct": 15.06,
+        "trades": 159,
+        "wins": 88,
+        "filtered_signals": 47,
+        "other_skipped": 453
+      }
+    },
+    "ema50_ema200": {
+      "A": {
+        "end_sek": 23431.3,
+        "return_pct": 17.16,
+        "trades": 217,
+        "wins": 108,
+        "filtered_signals": 121,
+        "other_skipped": 920
+      },
+      "B": {
+        "end_sek": 23315.3,
+        "return_pct": 16.58,
+        "trades": 155,
+        "wins": 83,
+        "filtered_signals": 84,
+        "other_skipped": 420
+      }
+    }
+  }
+}
