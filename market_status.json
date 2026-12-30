@@ -1,0 +1,26 @@
+{
+  "updated_at": "2026-12-30T12:50:58.125871+00:00",
+  "markets": {
+    "SE": {
+      "name": "OMXS30",
+      "symbol": "^OMX",
+      "date": "2026-12-30",
+      "close": 3382.9473,
+      "ema50": 3299.1619,
+      "ema200": 3191.0738,
+      "distance_ema200_pct": 6.01,
+      "status": "positive"
+    },
+    "US": {
+      "name": "S&P 500",
+      "symbol": "^GSPC",
+      "date": "2026-12-29",
+      "close": 7393.3999,
+      "ema50": 7368.5656,
+      "ema200": 7336.2262,
+      "distance_ema200_pct": 0.78,
+      "status": "positive"
+    }
+  },
+  "errors": {}
+}
