@@ -12,7 +12,7 @@
         "trades": 237,
         "wins": 113,
         "filtered_signals": 0,
-        "other_skipped": 1021
+        "other_skipped": 1020
       },
       "B": {
         "end_sek": 20817.49,
@@ -29,7 +29,7 @@
         "return_pct": 16.82,
         "trades": 225,
         "wins": 112,
-        "filtered_signals": 81,
+        "filtered_signals": 80,
         "other_skipped": 952
       },
       "B": {
@@ -47,7 +47,7 @@
         "return_pct": 17.16,
         "trades": 217,
         "wins": 108,
-        "filtered_signals": 121,
+        "filtered_signals": 120,
         "other_skipped": 920
       },
       "B": {

@@ -1,44 +1,44 @@
 {
-  "cutoff_signal_date": "2026-06-18",
+  "cutoff_signal_date": "2026-06-22",
   "method": "70/30 chronological unique signal dates; straddling trades excluded; each segment resets to 20000 SEK; indicative daily close valuation; fixed USD/SEK 10; exploratory holdout, not truly untouched because earlier model development used full history",
   "results": {
     "development": {
       "A": {
         "none": {
-          "trades": 166,
+          "trades": 165,
           "wins": 78,
           "filtered": 0,
-          "other_skipped": 711,
-          "return_pct": -0.24,
+          "other_skipped": 714,
+          "return_pct": 0.17,
           "max_daily_drawdown_pct": -7.32,
-          "avg_invested_pct": 46.8,
+          "avg_invested_pct": 46.9,
           "missing_price_position_days": 45,
           "first_date": "2025-04-03",
-          "last_date": "2026-06-17"
+          "last_date": "2026-06-18"
         },
         "ema200": {
-          "trades": 153,
+          "trades": 152,
           "wins": 77,
-          "filtered": 68,
-          "other_skipped": 656,
-          "return_pct": 7.7,
+          "filtered": 67,
+          "other_skipped": 660,
+          "return_pct": 8.23,
           "max_daily_drawdown_pct": -7.24,
-          "avg_invested_pct": 46.1,
+          "avg_invested_pct": 46.2,
           "missing_price_position_days": 34,
           "first_date": "2025-05-12",
-          "last_date": "2026-06-17"
+          "last_date": "2026-06-18"
         },
         "ema50_ema200": {
-          "trades": 145,
+          "trades": 144,
           "wins": 73,
-          "filtered": 108,
-          "other_skipped": 624,
-          "return_pct": 8.08,
+          "filtered": 107,
+          "other_skipped": 628,
+          "return_pct": 8.61,
           "max_daily_drawdown_pct": -7.21,
-          "avg_invested_pct": 46.9,
+          "avg_invested_pct": 47.0,
           "missing_price_position_days": 33,
           "first_date": "2025-05-20",
-          "last_date": "2026-06-17"
+          "last_date": "2026-06-18"
         }
       },
       "B": {
@@ -46,7 +46,7 @@
           "trades": 120,
           "wins": 54,
           "filtered": 0,
-          "other_skipped": 355,
+          "other_skipped": 356,
           "return_pct": -1.94,
           "max_daily_drawdown_pct": -7.24,
           "avg_invested_pct": 33.0,
@@ -58,7 +58,7 @@
           "trades": 111,
           "wins": 59,
           "filtered": 36,
-          "other_skipped": 328,
+          "other_skipped": 329,
           "return_pct": 8.18,
           "max_daily_drawdown_pct": -4.01,
           "avg_invested_pct": 33.4,
@@ -70,7 +70,7 @@
           "trades": 107,
           "wins": 54,
           "filtered": 73,
-          "other_skipped": 295,
+          "other_skipped": 296,
           "return_pct": 9.67,
           "max_daily_drawdown_pct": -4.0,
           "avg_invested_pct": 33.0,
@@ -83,39 +83,39 @@
     "holdout": {
       "A": {
         "none": {
-          "trades": 72,
-          "wins": 35,
+          "trades": 71,
+          "wins": 33,
           "filtered": 0,
           "other_skipped": 291,
-          "return_pct": 8.61,
-          "max_daily_drawdown_pct": -4.9,
-          "avg_invested_pct": 55.2,
+          "return_pct": 6.39,
+          "max_daily_drawdown_pct": -4.93,
+          "avg_invested_pct": 55.0,
           "missing_price_position_days": 3,
-          "first_date": "2026-06-18",
+          "first_date": "2026-06-22",
           "last_date": "2026-12-29"
         },
         "ema200": {
-          "trades": 72,
-          "wins": 35,
+          "trades": 71,
+          "wins": 33,
           "filtered": 13,
           "other_skipped": 278,
-          "return_pct": 8.61,
-          "max_daily_drawdown_pct": -4.9,
-          "avg_invested_pct": 55.2,
+          "return_pct": 6.39,
+          "max_daily_drawdown_pct": -4.93,
+          "avg_invested_pct": 55.0,
           "missing_price_position_days": 3,
-          "first_date": "2026-06-18",
+          "first_date": "2026-06-22",
           "last_date": "2026-12-29"
         },
         "ema50_ema200": {
-          "trades": 72,
-          "wins": 35,
+          "trades": 71,
+          "wins": 33,
           "filtered": 13,
           "other_skipped": 278,
-          "return_pct": 8.61,
-          "max_daily_drawdown_pct": -4.9,
-          "avg_invested_pct": 55.2,
+          "return_pct": 6.39,
+          "max_daily_drawdown_pct": -4.93,
+          "avg_invested_pct": 55.0,
           "missing_price_position_days": 3,
-          "first_date": "2026-06-18",
+          "first_date": "2026-06-22",
           "last_date": "2026-12-29"
         }
       },
