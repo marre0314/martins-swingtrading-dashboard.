@@ -7,55 +7,55 @@
   "results": {
     "none": {
       "A": {
-        "end_sek": 21759.54,
-        "return_pct": 8.8,
+        "end_sek": 21768.33,
+        "return_pct": 8.84,
         "trades": 237,
         "wins": 113,
         "filtered_signals": 0,
-        "other_skipped": 1020
+        "other_skipped": 1021
       },
       "B": {
-        "end_sek": 20817.49,
-        "return_pct": 4.09,
+        "end_sek": 20848.39,
+        "return_pct": 4.24,
         "trades": 168,
-        "wins": 83,
+        "wins": 84,
         "filtered_signals": 0,
-        "other_skipped": 491
+        "other_skipped": 492
       }
     },
     "ema200": {
       "A": {
-        "end_sek": 23363.05,
-        "return_pct": 16.82,
+        "end_sek": 23373.63,
+        "return_pct": 16.87,
         "trades": 225,
         "wins": 112,
-        "filtered_signals": 80,
+        "filtered_signals": 81,
         "other_skipped": 952
       },
       "B": {
-        "end_sek": 23011.86,
-        "return_pct": 15.06,
+        "end_sek": 23046.76,
+        "return_pct": 15.23,
         "trades": 159,
-        "wins": 88,
-        "filtered_signals": 47,
+        "wins": 89,
+        "filtered_signals": 48,
         "other_skipped": 453
       }
     },
     "ema50_ema200": {
       "A": {
-        "end_sek": 23431.3,
-        "return_pct": 17.16,
+        "end_sek": 23441.88,
+        "return_pct": 17.21,
         "trades": 217,
         "wins": 108,
-        "filtered_signals": 120,
+        "filtered_signals": 121,
         "other_skipped": 920
       },
       "B": {
-        "end_sek": 23315.27,
-        "return_pct": 16.58,
+        "end_sek": 23350.44,
+        "return_pct": 16.75,
         "trades": 155,
-        "wins": 83,
-        "filtered_signals": 84,
+        "wins": 84,
+        "filtered_signals": 85,
         "other_skipped": 420
       }
     }
